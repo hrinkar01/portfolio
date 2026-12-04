@@ -1,5 +1,65 @@
 [
   {
+    "id": "blt-235",
+    "number": 235,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-action",
+    "title": "blt-action: upgrade @actions/github and undici, fix octokit.rest calls, rebuild dist",
+    "url": "https://git.owaspblt.org/BLT/pull/235",
+    "status": "under_review",
+    "date": "Dec 4, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-220",
+    "number": 220,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-cron",
+    "title": "blt-cron: reach gold standard with custom domain, live homepage, and contributing guide",
+    "url": "https://git.owaspblt.org/BLT/pull/220",
+    "status": "approved",
+    "date": "Dec 4, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-268",
+    "number": 268,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-legacy",
+    "title": "blt-legacy: fix stored XSS and URL validation in admin link helpers",
+    "url": "https://git.owaspblt.org/BLT/pull/268",
+    "status": "approved",
+    "date": "Dec 4, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-183",
+    "number": 183,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-lettuce",
+    "title": "blt-lettuce: remove legacy dead files (local_settings.py, root terms.html, commented-out test, .env.sample junk)",
+    "url": "https://git.owaspblt.org/BLT/pull/183",
+    "status": "approved",
+    "date": "Nov 28, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-177",
+    "number": 177,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-rewards",
+    "title": "blt-rewards: remove unused public/script.js, styles.css and Jekyll _config.yml and fix the docs",
+    "url": "https://git.owaspblt.org/BLT/pull/177",
+    "status": "approved",
+    "date": "Nov 29, 2026",
+    "forge": "ForkMesh"
+  },
+  {
     "id": "blt-160",
     "number": 160,
     "repo": "OWASP/BLT",
@@ -19,7 +79,7 @@
     "subsystem": "blt-api",
     "title": "blt-api: restrict privileged fields on PATCH /bugs/{id} to staff",
     "url": "https://git.owaspblt.org/BLT/pull/157",
-    "status": "approved",
+    "status": "merged",
     "date": "Nov 24, 2026",
     "forge": "ForkMesh"
   },
@@ -55,7 +115,7 @@
     "subsystem": "blt-dash",
     "title": "blt-dash: reach Waypoint gold standard with CI test runner, contributing guide, and docs cleanup",
     "url": "https://git.owaspblt.org/BLT/pull/119",
-    "status": "under_review",
+    "status": "approved",
     "date": "Nov 13, 2026",
     "forge": "ForkMesh"
   },
@@ -79,7 +139,7 @@
     "subsystem": "blt-enforcement",
     "title": "blt-enforcement: label trademark check as demo, apply jurisdiction filter, and add external links",
     "url": "https://git.owaspblt.org/BLT/pull/100",
-    "status": "under_review",
+    "status": "approved",
     "date": "Nov 10, 2026",
     "forge": "ForkMesh"
   },
@@ -115,7 +175,7 @@
     "subsystem": "blt-tomato",
     "title": "blt-tomato: support custom funding_url and default_branch for funding files",
     "url": "https://git.owaspblt.org/BLT/pull/34",
-    "status": "approved",
+    "status": "closed",
     "date": "Oct 28, 2026",
     "forge": "ForkMesh"
   },

@@ -70,72 +70,69 @@ export default function Home() {
             <h2 className="section-title">02. Featured Projects</h2>
 
             <div className="projects-bento">
-              {/* Flagship Hero Card: ResQ — SIH '25 National Winner */}
+              {/* Flagship Hero Card: AXION — Autonomous AI Cyber Deception Framework */}
               <article className="project-card project-card-featured">
                 <div className="featured-card-header">
                   <div className="featured-title-wrap">
                     <span className="project-subhead">
                       <span className="kicker-pulse-dot" />
-                      FLAGSHIP IOT PLATFORM · HARDWARE EDITION
+                      CYBERSECURITY &amp; AI DECEPTION · ASGI GATEWAY
                     </span>
-                    <h3 className="featured-title">ResQ — IoT Disaster Emergency Network</h3>
+                    <h3 className="featured-title">AXION — Autonomous AI Cyber Deception Honeynet</h3>
                   </div>
                   <span className="project-badge highlight-badge">
-                    🏆 SIH &apos;25 GRAND FINALE WINNER
+                    🛡️ ACTIVE CYBER DECEPTION
                   </span>
                 </div>
 
                 <p className="project-lead">
-                  National award-winning zero-internet disaster emergency fabric engineered for active crisis zones. Combines decentralized mesh telemetry, long-range LoRa radio networks, and on-device offline multilingual AI.
+                  Autonomous AI cyber deception honeynet and ASGI gateway built on Python 3.10+. Replaces predictable firewall rejections with hyper-realistic generative server illusions, socket tarpits, and canary honeytokens to exhaust attacker compute and capture true forensic attribution.
                 </p>
 
                 <div className="featured-content-split">
                   <ul className="project-bullets">
                     <li>
-                      <strong>Resilient Mesh Radio Fabric:</strong> Hybrid ESP-Mesh and LoRa protocol maintaining robust multi-hop communication across zero-internet disaster perimeters.
+                      <strong>Asynchronous Socket Tarpit:</strong> Streams convincing HTTP 200 OK illusions line-by-line over 15+ seconds to exhaust automated scanner concurrency pools (sqlmap, ffuf, Nuclei).
                     </li>
                     <li>
-                      <strong>Distributed Environmental Telemetry:</strong> Autonomous edge sensor nodes for continuous environmental telemetry, toxic hazard detection, and autonomous alerts.
+                      <strong>Canary Honeytoken Vault:</strong> Seeds dormant cloud credentials (AWS IAM, GitHub PAT, Stripe, JWT) into responses to capture residential ISP IPs when tested externally.
                     </li>
                     <li>
-                      <strong>Decentralized LLM Terminal:</strong> Raspberry Pi field terminal running on-device multilingual LLM inference (Hindi, English, Tamil) for real-time triage without internet.
+                      <strong>In-Memory Anti-DoS Cache:</strong> Serves repeated botnet sweeps in &lt;0.20ms at $0 LLM cost via local Ollama inference and 1-line <code>AxionShield</code> ASGI middleware.
                     </li>
                   </ul>
 
                   <div className="featured-metrics-card">
                     <div className="metric-box">
-                      <span className="metric-num">₹1,50,000</span>
-                      <span className="metric-label">1st Place Top Prize</span>
+                      <span className="metric-num">&lt;0.20ms</span>
+                      <span className="metric-label">Anti-DoS Cache Hit</span>
                     </div>
                     <div className="metric-box">
-                      <span className="metric-num">Govt. of India</span>
-                      <span className="metric-label">Grand Finale Champion</span>
+                      <span className="metric-num">15s+</span>
+                      <span className="metric-label">Async Socket Tarpit</span>
                     </div>
                     <div className="metric-box">
-                      <span className="metric-num">Zero-Internet</span>
-                      <span className="metric-label">Hardware Edge Fabric</span>
+                      <span className="metric-num">$0 Cost</span>
+                      <span className="metric-label">Local Ollama Engine</span>
                     </div>
                   </div>
                 </div>
 
                 <div className="project-card-footer">
                   <div className="project-tags">
-                    <span className="tag highlight-tag">ESP32 &amp; ESP-Mesh</span>
-                    <span className="tag highlight-tag">Long-Range LoRa</span>
-                    <span className="tag">Raspberry Pi</span>
-                    <span className="tag">Python</span>
-                    <span className="tag">Local LLM</span>
-                    <span className="tag">Hardware Embedded</span>
+                    <span className="tag highlight-tag">Python 3.10+</span>
+                    <span className="tag highlight-tag">ASGI / FastAPI</span>
+                    <span className="tag">Ollama LLM</span>
+                    <span className="tag">Canary Honeytokens</span>
+                    <span className="tag">Docker</span>
+                    <span className="tag">Cybersecurity</span>
                   </div>
                   <div className="project-links">
-                    <a href="#gallery" className="proj-action-btn primary">
-                      View in Gallery ↗
-                    </a>
                     <a
-                      href="https://github.com/hrinkar01"
+                      href="https://github.com/hrinkar01/axion"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="proj-action-btn"
+                      className="proj-action-btn primary"
                     >
                       Source Code ↗
                     </a>
@@ -143,9 +140,58 @@ export default function Home() {
                 </div>
               </article>
 
-              {/* Dual Projects Subgrid: REWIND & Memoraid */}
+              {/* Dual Projects Subgrid: ResQ & REWIND */}
               <div className="projects-subgrid">
-                {/* Project 2: REWIND */}
+                {/* Project 2: ResQ — SIH '25 National Winner */}
+                <article className="project-card subgrid-card">
+                  <div className="card-content-top">
+                    <div className="project-header-top">
+                      <div>
+                        <span className="project-subhead">FLAGSHIP IOT · HARDWARE EDITION</span>
+                        <h3 className="subgrid-card-title">ResQ — IoT Disaster Emergency Network</h3>
+                      </div>
+                      <span className="project-badge highlight-badge">🏆 SIH &apos;25 WINNER</span>
+                    </div>
+                    <p className="project-lead">
+                      National award-winning zero-internet disaster emergency fabric engineered for active crisis zones. Combines decentralized mesh telemetry, long-range LoRa radio networks, and on-device offline multilingual AI.
+                    </p>
+                    <ul className="project-bullets">
+                      <li>
+                        <strong>Resilient Mesh Radio Fabric:</strong> Hybrid ESP-Mesh and LoRa protocol maintaining multi-hop communication across zero-internet disaster perimeters.
+                      </li>
+                      <li>
+                        <strong>Distributed Environmental Telemetry:</strong> Autonomous edge sensor nodes for continuous telemetry, toxic hazard detection, and automated alerts.
+                      </li>
+                      <li>
+                        <strong>Decentralized LLM Terminal:</strong> Raspberry Pi field terminal running on-device multilingual LLM inference (Hindi, English, Tamil) for real-time triage.
+                      </li>
+                    </ul>
+                  </div>
+                  <div className="card-content-bottom">
+                    <div className="project-tags">
+                      <span className="tag highlight-tag">ESP32 &amp; ESP-Mesh</span>
+                      <span className="tag highlight-tag">Long-Range LoRa</span>
+                      <span className="tag">Raspberry Pi</span>
+                      <span className="tag">Python</span>
+                      <span className="tag">Local LLM</span>
+                    </div>
+                    <div className="project-links">
+                      <a href="#gallery" className="proj-action-btn primary">
+                        View in Gallery ↗
+                      </a>
+                      <a
+                        href="https://github.com/hrinkar01"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="proj-action-btn"
+                      >
+                        Source Code ↗
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                {/* Project 3: REWIND */}
                 <article className="project-card subgrid-card">
                   <div className="card-content-top">
                     <div className="project-header-top">
@@ -181,52 +227,6 @@ export default function Home() {
                     <div className="project-links">
                       <a
                         href="https://github.com/hrinkar01/rewind"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="proj-action-btn"
-                      >
-                        Source Code ↗
-                      </a>
-                    </div>
-                  </div>
-                </article>
-
-                {/* Project 3: Memoraid */}
-                <article className="project-card subgrid-card">
-                  <div className="card-content-top">
-                    <div className="project-header-top">
-                      <div>
-                        <span className="project-subhead">EDGE AI &amp; WEARABLE</span>
-                        <h3 className="subgrid-card-title">Memoraid — Wearable Memory Aid</h3>
-                      </div>
-                      <span className="project-badge">EDGE AI</span>
-                    </div>
-                    <p className="project-lead">
-                      Localized, privacy-first wearable Raspberry Pi device engineered to mitigate short-term memory loss in dementia patients through ambient speech logging and recall.
-                    </p>
-                    <ul className="project-bullets">
-                      <li>
-                        <strong>Offline Speech Pipeline:</strong> 100% on-device local Speech-to-Text conversation logging, completely eliminating cloud data leaks.
-                      </li>
-                      <li>
-                        <strong>Micro-Query Recall Engine:</strong> Fast contextual query engine paired with an embedded OLED display for time-sensitive conversation retrieval.
-                      </li>
-                      <li>
-                        <strong>Edge Hardware Optimization:</strong> Streamlined storage pipelines enabling 24/7 continuous operation on constrained Raspberry Pi nodes.
-                      </li>
-                    </ul>
-                  </div>
-                  <div className="card-content-bottom">
-                    <div className="project-tags">
-                      <span className="tag">Raspberry Pi</span>
-                      <span className="tag">Python</span>
-                      <span className="tag">Offline ASR</span>
-                      <span className="tag">OLED Display</span>
-                      <span className="tag">Edge Computing</span>
-                    </div>
-                    <div className="project-links">
-                      <a
-                        href="https://github.com/hrinkar01"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="proj-action-btn"
