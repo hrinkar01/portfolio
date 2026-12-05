@@ -19,7 +19,7 @@
     "subsystem": "blt-cron",
     "title": "blt-cron: reach gold standard with custom domain, live homepage, and contributing guide",
     "url": "https://git.owaspblt.org/BLT/pull/220",
-    "status": "approved",
+    "status": "merged",
     "date": "Dec 4, 2026",
     "forge": "ForkMesh"
   },
@@ -43,7 +43,7 @@
     "subsystem": "blt-lettuce",
     "title": "blt-lettuce: remove legacy dead files (local_settings.py, root terms.html, commented-out test, .env.sample junk)",
     "url": "https://git.owaspblt.org/BLT/pull/183",
-    "status": "approved",
+    "status": "merged",
     "date": "Nov 28, 2026",
     "forge": "ForkMesh"
   },
@@ -103,7 +103,7 @@
     "subsystem": "blt-dash",
     "title": "blt-dash: attach security headers and CORS to static asset responses",
     "url": "https://git.owaspblt.org/BLT/pull/122",
-    "status": "approved",
+    "status": "merged",
     "date": "Nov 14, 2026",
     "forge": "ForkMesh"
   },
@@ -127,7 +127,7 @@
     "subsystem": "blt-dash",
     "title": "blt-dash: respect prefers-reduced-motion, keep title static, and remove pointer cursor",
     "url": "https://git.owaspblt.org/BLT/pull/115",
-    "status": "approved",
+    "status": "merged",
     "date": "Nov 11, 2026",
     "forge": "ForkMesh"
   },
