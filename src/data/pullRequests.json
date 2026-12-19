@@ -1,5 +1,77 @@
 [
   {
+    "id": "blt-351",
+    "number": 351,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-cve",
+    "title": "blt-cve: escape registry feed and harden validation",
+    "url": "https://git.owaspblt.org/BLT/pull/351",
+    "status": "under_review",
+    "date": "Dec 15, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-347",
+    "number": 347,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-ideas",
+    "title": "blt-ideas: add 2027 cycle section and archive 2026 ideas",
+    "url": "https://git.owaspblt.org/BLT/pull/347",
+    "status": "approved",
+    "date": "Dec 14, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-317",
+    "number": 317,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-cli",
+    "title": "blt-cli: add LICENSE, CONTRIBUTING.md, and update README for gold standard",
+    "url": "https://git.owaspblt.org/BLT/pull/317",
+    "status": "approved",
+    "date": "Dec 12, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-324",
+    "number": 324,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-api",
+    "title": "blt-api: filter is_hidden=1 bugs from public read endpoints",
+    "url": "https://git.owaspblt.org/BLT/pull/324",
+    "status": "approved",
+    "date": "Dec 12, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-316",
+    "number": 316,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-api",
+    "title": "blt-api: reject purpose-scoped JWTs in PATCH and DELETE /bugs/{id}",
+    "url": "https://git.owaspblt.org/BLT/pull/316",
+    "status": "approved",
+    "date": "Dec 12, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-309",
+    "number": 309,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-api",
+    "title": "blt-api: strip reporter_ip_address in PATCH /bugs/{id} response",
+    "url": "https://git.owaspblt.org/BLT/pull/309",
+    "status": "merged",
+    "date": "Dec 12, 2026",
+    "forge": "ForkMesh"
+  },
+  {
     "id": "blt-235",
     "number": 235,
     "repo": "OWASP/BLT",
@@ -7,8 +79,8 @@
     "subsystem": "blt-action",
     "title": "blt-action: upgrade @actions/github and undici, fix octokit.rest calls, rebuild dist",
     "url": "https://git.owaspblt.org/BLT/pull/235",
-    "status": "under_review",
-    "date": "Dec 4, 2026",
+    "status": "approved",
+    "date": "Dec 5, 2026",
     "forge": "ForkMesh"
   },
   {
@@ -31,8 +103,20 @@
     "subsystem": "blt-legacy",
     "title": "blt-legacy: fix stored XSS and URL validation in admin link helpers",
     "url": "https://git.owaspblt.org/BLT/pull/268",
-    "status": "approved",
+    "status": "merged",
     "date": "Dec 4, 2026",
+    "forge": "ForkMesh"
+  },
+  {
+    "id": "blt-177",
+    "number": 177,
+    "repo": "OWASP/BLT",
+    "repoUrl": "https://git.owaspblt.org/BLT",
+    "subsystem": "blt-rewards",
+    "title": "blt-rewards: remove unused public/script.js, styles.css and Jekyll _config.yml and fix the docs",
+    "url": "https://git.owaspblt.org/BLT/pull/177",
+    "status": "merged",
+    "date": "Nov 29, 2026",
     "forge": "ForkMesh"
   },
   {
@@ -45,18 +129,6 @@
     "url": "https://git.owaspblt.org/BLT/pull/183",
     "status": "merged",
     "date": "Nov 28, 2026",
-    "forge": "ForkMesh"
-  },
-  {
-    "id": "blt-177",
-    "number": 177,
-    "repo": "OWASP/BLT",
-    "repoUrl": "https://git.owaspblt.org/BLT",
-    "subsystem": "blt-rewards",
-    "title": "blt-rewards: remove unused public/script.js, styles.css and Jekyll _config.yml and fix the docs",
-    "url": "https://git.owaspblt.org/BLT/pull/177",
-    "status": "approved",
-    "date": "Nov 29, 2026",
     "forge": "ForkMesh"
   },
   {
