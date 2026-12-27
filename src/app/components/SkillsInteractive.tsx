@@ -44,6 +44,7 @@ const CATEGORIES: SkillCategory[] = [
     icon: "💻",
     summary: "Systems programming, concurrency, and performance scripting",
     skills: [
+      { name: "Rust", isCore: true, projectNote: "ShellTalk — terminal-first private messenger", category: "languages" },
       { name: "Python", isCore: true, projectNote: "OWASP BLT, REWIND, Memoraid", category: "languages" },
       { name: "C", isCore: true, projectNote: "Low-level firmware & memory control", category: "languages" },
       { name: "C++", isCore: true, projectNote: "Embedded optimization & systems code", category: "languages" },

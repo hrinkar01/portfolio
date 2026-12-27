@@ -2837,3 +2837,136 @@ a:hover {
     height: 6px;
   }
 }
+
+/* Standardized at-a-glance flow panel for subgrid project cards */
+.project-glance {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  padding: 0.78rem 0.85rem;
+  border: 1px solid rgba(221, 221, 221, 0.08);
+  border-radius: 10px;
+  background: rgba(48, 71, 94, 0.28);
+}
+
+.project-glance-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+
+.project-glance-eyebrow {
+  font-family: var(--font-jetbrains-mono, monospace);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.project-glance-meta {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.project-glance-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.project-glance-steps li {
+  position: relative;
+  min-width: 0;
+  padding: 0.5rem 0.55rem;
+  border: 1px solid rgba(221, 221, 221, 0.08);
+  border-radius: 7px;
+  background: rgba(34, 40, 49, 0.62);
+}
+
+.project-glance-steps li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -0.58rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.project-glance-num {
+  display: block;
+  margin-bottom: 0.22rem;
+  font-family: var(--font-jetbrains-mono, monospace);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.project-glance-steps strong {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.project-glance-steps small {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.64rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+@media (max-width: 560px) {
+  .project-glance {
+    padding: 0.7rem 0.72rem;
+  }
+
+  .project-glance-steps {
+    grid-template-columns: 1fr;
+    gap: 0.62rem;
+  }
+
+  .project-glance-steps li:not(:last-child)::after {
+    content: "↓";
+    right: auto;
+    top: auto;
+    left: 50%;
+    bottom: -0.54rem;
+    transform: translateX(-50%);
+  }
+}
+
+/* ShellTalk — full-width three-point layout (no side panel) */
+.shelltalk-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.shelltalk-points li {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .shelltalk-points {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+}

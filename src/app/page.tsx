@@ -3,6 +3,7 @@ import HeroAnimated from "./components/HeroAnimated";
 import SkillsInteractive from "./components/SkillsInteractive";
 import PullRequestsList from "./components/PullRequestsList";
 import ContactSection from "./components/ContactSection";
+import ShellTalkShowcase from "./components/ShellTalkShowcase";
 
 export default function Home() {
   return (
@@ -70,7 +71,10 @@ export default function Home() {
             <h2 className="section-title">02. Featured Projects</h2>
 
             <div className="projects-bento">
-              {/* Flagship Hero Card: AXION — Autonomous AI Cyber Deception Framework */}
+              {/* Flagship Hero Card: ShellTalk — Terminal-first P2P E2EE Messenger */}
+              <ShellTalkShowcase sourceHref="https://github.com/hrinkar01/shelltalk" />
+
+              {/* Flagship Card: AXION — Autonomous AI Cyber Deception Framework */}
               <article className="project-card project-card-featured">
                 <div className="featured-card-header">
                   <div className="featured-title-wrap">
@@ -134,7 +138,7 @@ export default function Home() {
                       rel="noopener noreferrer"
                       className="proj-action-btn primary"
                     >
-                      Source Code ↗
+                      View Source ↗
                     </a>
                   </div>
                 </div>
@@ -155,6 +159,31 @@ export default function Home() {
                     <p className="project-lead">
                       National award-winning zero-internet disaster emergency fabric engineered for active crisis zones. Combines decentralized mesh telemetry, long-range LoRa radio networks, and on-device offline multilingual AI.
                     </p>
+
+                    <div className="project-glance" aria-label="How ResQ works">
+                      <div className="project-glance-head">
+                        <span className="project-glance-eyebrow">HOW IT WORKS</span>
+                        <span className="project-glance-meta">works with zero internet</span>
+                      </div>
+                      <ol className="project-glance-steps">
+                        <li>
+                          <span className="project-glance-num">01</span>
+                          <strong>Sensor nodes</strong>
+                          <small>gas + hazard data</small>
+                        </li>
+                        <li>
+                          <span className="project-glance-num">02</span>
+                          <strong>Mesh + LoRa</strong>
+                          <small>relay across zones</small>
+                        </li>
+                        <li>
+                          <span className="project-glance-num">03</span>
+                          <strong>Field terminal</strong>
+                          <small>offline AI triage</small>
+                        </li>
+                      </ol>
+                    </div>
+
                     <ul className="project-bullets">
                       <li>
                         <strong>Resilient Mesh Radio Fabric:</strong> Hybrid ESP-Mesh and LoRa protocol maintaining multi-hop communication across zero-internet disaster perimeters.
@@ -179,14 +208,6 @@ export default function Home() {
                       <a href="#gallery" className="proj-action-btn primary">
                         View in Gallery ↗
                       </a>
-                      <a
-                        href="https://github.com/hrinkar01"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="proj-action-btn"
-                      >
-                        Source Code ↗
-                      </a>
                     </div>
                   </div>
                 </article>
@@ -204,6 +225,31 @@ export default function Home() {
                     <p className="project-lead">
                       High-speed deterministic debugging engine that records memory execution state snapshots, allowing developers to visually scrub backward through code execution history to isolate root causes.
                     </p>
+
+                    <div className="project-glance" aria-label="How REWIND works">
+                      <div className="project-glance-head">
+                        <span className="project-glance-eyebrow">HOW IT WORKS</span>
+                        <span className="project-glance-meta">debug backwards</span>
+                      </div>
+                      <ol className="project-glance-steps">
+                        <li>
+                          <span className="project-glance-num">01</span>
+                          <strong>Record</strong>
+                          <small>capture state history</small>
+                        </li>
+                        <li>
+                          <span className="project-glance-num">02</span>
+                          <strong>Rewind</strong>
+                          <small>scrub back in time</small>
+                        </li>
+                        <li>
+                          <span className="project-glance-num">03</span>
+                          <strong>Fix</strong>
+                          <small>patch live, no restart</small>
+                        </li>
+                      </ol>
+                    </div>
+
                     <ul className="project-bullets">
                       <li>
                         <strong>Sub-Millisecond State Diffing:</strong> Recursive differential state analyzer detecting added, modified, and removed variables across nested structures in &lt; 0.001s.
@@ -218,8 +264,8 @@ export default function Home() {
                   </div>
                   <div className="card-content-bottom">
                     <div className="project-tags">
-                      <span className="tag">Python</span>
-                      <span className="tag">Systems Programming</span>
+                      <span className="tag highlight-tag">Python</span>
+                      <span className="tag highlight-tag">Systems Programming</span>
                       <span className="tag">Concurrency</span>
                       <span className="tag">Sockets</span>
                       <span className="tag">CLI</span>
@@ -229,9 +275,9 @@ export default function Home() {
                         href="https://github.com/hrinkar01/rewind"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="proj-action-btn"
+                        className="proj-action-btn primary"
                       >
-                        Source Code ↗
+                        View Source ↗
                       </a>
                     </div>
                   </div>
